@@ -1,6 +1,6 @@
 # CarbonEditor
 
-CarbonEditor is an egui text editor and a sister library to [CarbonUI](../carbonui). It is a standalone crate: CarbonUI is not a dependency. v1 edits a buffer, wraps long lines, and keeps a project of open files. Text is set in [Lyth Mono](https://github.com/why-trv/LythMono). Dark and light themes restyle the editor and the stock egui widgets around it.
+CarbonEditor is an egui text editor and a sister library to [CarbonUI](https://github.com/lejio/carbon-ui). It is a standalone crate: CarbonUI is not a dependency. v1 edits a buffer, wraps long lines, and keeps a project of open files. Text is set in [Lyth Mono](https://github.com/why-trv/LythMono). Dark and light themes restyle the editor and the stock egui widgets around it.
 
 ## Run the gallery
 
